@@ -77,6 +77,10 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .tl p{margin:0 0 .6rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem;margin:1rem 0 0}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+.gallery figcaption{font:500 .85rem var(--head);color:var(--muted);margin-top:.35rem}
 </style>
 </head>
 <body>
@@ -184,7 +188,12 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
           <dt>Tools</dt><dd>HTML, CSS, JavaScript, Node.js, Express, JSON file storage</dd>
           <dt>Links</dt><dd><a href="https://github.com/Menuradeshan1/Nexora" target="_blank" rel="noopener">GitHub repository</a></dd>
         </dl>
-        <div class="shot" role="img" aria-label="Screenshot placeholder for Nexora">Nexora screenshot goes here</div>
+        <div class="gallery">
+          <figure><a href="nexora-1.jpg" target="_blank" rel="noopener"><img src="nexora-1.jpg" alt="Nexora storefront home page with a hero banner and an Explore collection button" loading="lazy"></a><figcaption>Storefront home page</figcaption></figure>
+          <figure><a href="nexora-2.jpg" target="_blank" rel="noopener"><img src="nexora-2.jpg" alt="Nexora product listing showing product cards with prices and Add to bag buttons" loading="lazy"></a><figcaption>Product listing with add to bag</figcaption></figure>
+          <figure><a href="nexora-3.jpg" target="_blank" rel="noopener"><img src="nexora-3.jpg" alt="Nexora admin dashboard with an add product form and the list of products with delete buttons" loading="lazy"></a><figcaption>Admin dashboard: products</figcaption></figure>
+          <figure><a href="nexora-4.jpg" target="_blank" rel="noopener"><img src="nexora-4.jpg" alt="Nexora admin dashboard showing the save product form and the recent orders list" loading="lazy"></a><figcaption>Admin dashboard: orders</figcaption></figure>
+        </div>
       </article>
       <article class="proj">
         <h3>[Project 2 name]</h3>
