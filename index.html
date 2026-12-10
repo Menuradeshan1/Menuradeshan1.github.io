@@ -7,13 +7,14 @@
 <meta name="description" content="Portfolio of Menura Deshan: about, education, skills, projects, experience, CV and contact.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F3F6F9; --ink:#12223A; --muted:#4A5A70; --line:#C9D3DF;
-  --brand:#0B5C7D; --mark:#F2B134; --surface:#FFFFFF;
+  color-scheme:dark;
+  --paper:#111111; --ink:#F4F4F4; --muted:#A9A9A9; --line:#2C2C2C;
+  --brand:#FF6B2C; --mark:#FF6B2C; --surface:#1A1A1A;
   --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
-  --body:"Source Serif 4",Georgia,serif;
+  --body:"DM Sans","Segoe UI",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
@@ -56,7 +57,7 @@ section p{margin:0 0 1rem}
 .chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:.4rem 0 0;padding:0}
 .chips li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;font:500 .95rem var(--head)}
 .chips li b{color:var(--brand);margin-left:.4rem}
-.chips.sk li{border-color:var(--brand);color:var(--brand);background:#E6F1F6}
+.chips.sk li{border-color:var(--brand);color:var(--brand);background:#2A1A12}
 .tl{position:relative;border-left:3px solid var(--line);padding:0 0 2rem 1.6rem;margin-left:.4rem}
 .tl:last-child{padding-bottom:0}
 .tl::before{content:"";position:absolute;left:-9.5px;top:.3rem;width:16px;height:16px;border-radius:50%;background:var(--mark);border:3px solid var(--paper)}
@@ -81,6 +82,29 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
 .gallery figure{margin:0}
 .gallery img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
 .gallery figcaption{font:500 .85rem var(--head);color:var(--muted);margin-top:.35rem}
+
+.btn.p{background:var(--brand);border-color:var(--brand);color:#111}
+.btn.p:hover{background:#FF8A55;border-color:#FF8A55}
+.btn.s{color:var(--ink);border-color:var(--ink)}
+.btn.s:hover{color:#111}
+.skip{background:var(--brand);color:#111}
+nav a.cta{background:var(--brand);color:#111;padding:.45rem 1rem;border-radius:999px;border:0;font-weight:700}
+nav a.cta:hover{background:#FF8A55;color:#111}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2.5rem;align-items:center}
+.eyebrow{font:700 .9rem var(--head);letter-spacing:.2em;text-transform:uppercase;color:var(--brand);margin:0 0 1rem}
+.hero-art{aspect-ratio:4/5;border-radius:14px;background:radial-gradient(circle at 30% 20%,#FF8A55,#B83A0A 70%);display:grid;place-items:center;overflow:hidden}
+.hero-art span{font:800 clamp(5rem,16vw,10rem)/1 var(--head);color:rgba(17,17,17,.85);letter-spacing:-.04em}
+section.wide{grid-template-columns:1fr}
+.wide>.cards{max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.card{background:var(--surface);border-radius:10px;padding:1.6rem}
+.card h3{font:700 1.15rem var(--head);margin:0 0 .6rem}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.card.hot{background:var(--brand);color:#111}
+.card.hot p{color:#2a1408}
+.stats{list-style:none;margin:1.2rem 0 0;padding:1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1rem;background:var(--surface);border-radius:10px}
+.stats b{display:block;font:800 2rem var(--head);color:var(--brand)}
+.stats span{color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-art{aspect-ratio:16/9;order:-1}}
 </style>
 </head>
 <body>
@@ -98,6 +122,7 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
         <li><a href="#experience">Experience</a></li>
         <li><a href="#cv">CV</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a class="cta" href="mailto:deshanmenura10@gmail.com">Let's talk</a></li>
       </ul>
     </nav>
   </div>
@@ -105,6 +130,9 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
 
 <main id="main">
   <div class="hero" id="home">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Hello, I'm</p>
     <h1>Menura Deshan</h1>
     <p class="role">BICT (Hons) undergraduate, University of Vavuniya</p>
     <p class="intro">I am an ICT undergraduate who enjoys building software and learning about artificial intelligence. I am looking for an internship where I can learn from a team and contribute to real projects.</p>
@@ -117,7 +145,24 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font
       <li>BICT (Hons), graduating 2029</li>
       <li>Java, JavaScript, C++, C#, AI/ML</li>
     </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true"><span>MD</span></div>
+    </div>
   </div>
+
+  <section id="services" class="wide">
+    <h2>What I do</h2>
+    <div class="cards">
+      <article class="card hot"><h3>Software development</h3><p>Writing programs and solving problems in Java, C++ and C#.</p></article>
+      <article class="card"><h3>Web development</h3><p>Building web apps with HTML, CSS, JavaScript, Node.js and Express, like my Nexora store.</p></article>
+      <article class="card"><h3>AI and machine learning</h3><p>Learning the fundamentals and exploring how AI can solve real problems.</p></article>
+    </div>
+    <ul class="stats">
+      <li><b>5</b><span>Technical skills</span></li>
+      <li><b>1</b><span>Project published</span></li>
+      <li><b>2029</b><span>Expected graduation</span></li>
+    </ul>
+  </section>
 
   <section id="about">
     <h2>About me</h2>
