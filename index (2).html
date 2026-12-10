@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menura Deshan | Portfolio</title>
+<meta name="description" content="Portfolio of Menura Deshan: about, education, skills, projects, experience, CV and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F6F9; --ink:#12223A; --muted:#4A5A70; --line:#C9D3DF;
+  --brand:#0B5C7D; --mark:#F2B134; --surface:#FFFFFF;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.65 var(--body)}
+a{color:var(--brand)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:20}
+.skip:focus{left:0}
+header.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .in{max-width:68rem;margin:0 auto;padding:.7rem 1.25rem;display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{font:800 1.1rem var(--head);color:var(--ink);text-decoration:none}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{font:500 .95rem var(--head);color:var(--muted);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+nav a:hover{color:var(--ink);border-color:var(--mark)}
+main,footer .in{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+.hero{padding:clamp(3rem,10vw,7rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.hero h1{font:800 clamp(3rem,11vw,8rem)/.95 var(--head);letter-spacing:-.03em;margin:0 0 1.5rem}
+.hero .role{font:700 clamp(1.1rem,2.4vw,1.5rem) var(--head);color:var(--brand);margin:0 0 1rem}
+.hero p.intro{max-width:36rem;margin:0 0 1.75rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{font:700 1rem var(--head);padding:.75rem 1.3rem;border-radius:4px;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:#fff}
+.btn.p:hover{background:var(--brand);border-color:var(--brand)}
+.btn.s{color:var(--ink)}
+.btn.s:hover{background:var(--mark);border-color:var(--mark)}
+section{padding:3.2rem 0;border-top:1px solid var(--line);display:grid;grid-template-columns:12rem 1fr;gap:1rem 2.5rem}
+section>h2{font:800 1.6rem var(--head);margin:0;letter-spacing:-.01em}
+section>div{max-width:42rem}
+section p{margin:0 0 1rem}
+.edu h3,.item h3{font:700 1.15rem var(--head);margin:0}
+.meta{color:var(--muted);font-size:.95rem;margin:.15rem 0 .6rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1.5rem}
+.skills h3{font:700 1rem var(--head);margin:0 0 .5rem}
+.skills ul{margin:0;padding-left:1.1rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--brand);border-radius:6px;padding:1.5rem;margin-bottom:1.5rem}
+.proj:last-child{margin-bottom:0}
+.hero h1::after{content:"";display:block;width:6rem;height:9px;background:var(--mark);margin-top:1.3rem}
+.facts{list-style:none;margin:2.5rem 0 0;padding:1.4rem 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.6rem 2.5rem;font:500 1rem var(--head);color:var(--muted)}
+.facts strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:.4rem 0 0;padding:0}
+.chips li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.3rem .9rem;font:500 .95rem var(--head)}
+.chips li b{color:var(--brand);margin-left:.4rem}
+.chips.sk li{border-color:var(--brand);color:var(--brand);background:#E6F1F6}
+.tl{position:relative;border-left:3px solid var(--line);padding:0 0 2rem 1.6rem;margin-left:.4rem}
+.tl:last-child{padding-bottom:0}
+.tl::before{content:"";position:absolute;left:-9.5px;top:.3rem;width:16px;height:16px;border-radius:50%;background:var(--mark);border:3px solid var(--paper)}
+section>h2::before{content:"";display:block;width:2.2rem;height:5px;background:var(--mark);margin-bottom:.6rem}
+.proj h3{font:700 1.3rem var(--head);margin:0 0 .3rem}
+.proj dl{margin:.8rem 0 0;display:grid;grid-template-columns:7.5rem 1fr;gap:.35rem 1rem;font-size:.98rem}
+.proj dt{font:700 .95rem var(--head);color:var(--muted)}
+.proj dd{margin:0}
+.shot{margin:.9rem 0 0;border:2px dashed var(--line);border-radius:4px;aspect-ratio:16/9;display:grid;place-items:center;color:var(--muted);font:500 .9rem var(--head);background:var(--surface)}
+.contact dl{display:grid;grid-template-columns:7rem 1fr;gap:.5rem 1rem;margin:0}
+.contact dt{font:700 1rem var(--head);color:var(--muted)}
+.contact dd{margin:0}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.92rem}
+@media (max-width:760px){
+  section{grid-template-columns:1fr;gap:1rem}
+  .proj dl,.contact dl{grid-template-columns:1fr;gap:0}
+  .proj dd,.contact dd{margin-bottom:.5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.tl p{margin:0 0 .6rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="in">
+    <a class="logo" href="#home">Menura Deshan</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="home">
+    <h1>Menura Deshan</h1>
+    <p class="role">BICT (Hons) undergraduate, University of Vavuniya</p>
+    <p class="intro">I am an ICT undergraduate who enjoys building software and learning about artificial intelligence. I am looking for an internship where I can learn from a team and contribute to real projects.</p>
+    <div class="btns">
+      <a class="btn p" href="#projects">See my projects</a>
+      <a class="btn s" href="Menura_Deshan_CV.pdf" download>Download CV</a>
+    </div>
+    <ul class="facts">
+      <li><strong>University of Vavuniya</strong></li>
+      <li>BICT (Hons), graduating 2029</li>
+      <li>Java, JavaScript, C++, C#, AI/ML</li>
+    </ul>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div>
+      <p>I am studying for a Bachelor of Information and Communication Technology (Honours) at the University of Vavuniya, graduating in 2029. I work with Java, JavaScript, C++ and C#, and I am learning artificial intelligence and machine learning. I am at the start of my career, so I am looking for chances to learn on real projects and build practical experience.</p>
+      <p><strong>Interests:</strong> software development, artificial intelligence and machine learning, system analysis and design</p>
+      <p><strong>Career objective:</strong> to secure a software development internship where I can apply what I am learning, grow with an experienced team and contribute to real projects.</p>
+    </div>
+  </section>
+
+  <section id="education" class="edu">
+    <h2>Education</h2>
+    <div>
+      <div class="tl">
+        <h3>Bachelor of Information and Communication Technology (Honours), BICT (Hons)</h3>
+        <p class="meta">University of Vavuniya &middot; Expected graduation 2029</p>
+      </div>
+      <div class="tl">
+        <h3>GCE Advanced Level</h3>
+        <p class="meta">A/Vidyadarsha Maha Vidyalaya &middot; 2023/2024</p>
+        <ul class="chips">
+          <li>Science for Technology <b>B</b></li><li>Information and Communication Technology <b>C</b></li><li>Engineering Technology <b>C</b></li>
+        </ul>
+      </div>
+      <div class="tl">
+        <h3>GCE Ordinary Level</h3>
+        <p class="meta">A/Vidyadarsha Maha Vidyalaya &middot; 2022</p>
+        <ul class="chips">
+          <li>Mathematics <b>A</b></li><li>Sinhala <b>A</b></li><li>Buddhism <b>A</b></li><li>History <b>A</b></li><li>Sinhala Literature <b>A</b></li><li>Health <b>A</b></li><li>English <b>B</b></li><li>Tamil <b>B</b></li><li>Science <b>C</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills" style="max-width:none">
+      <div>
+        <h3>Technical</h3>
+        <ul class="chips sk">
+          <li>Java</li><li>JavaScript</li><li>C++</li><li>C#</li><li>AI and machine learning</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Analysis and design</h3>
+        <ul class="chips">
+          <li>Requirements gathering</li><li>UML use-case diagrams</li><li>UML activity diagrams</li><li>Wireframing</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Soft skills</h3>
+        <ul class="chips">
+          <li>[e.g. Teamwork]</li><li>[e.g. Communication]</li><li>[e.g. Time management]</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div style="max-width:none">
+      <article class="proj">
+        <h3>[Project 1 name]</h3>
+        <p>[One line on what it is.]</p>
+        <dl>
+          <dt>Problem</dt><dd>[What problem did it solve?]</dd>
+          <dt>My contribution</dt><dd>[What exactly did you do?]</dd>
+          <dt>Tools</dt><dd>[e.g. HTML, CSS, JavaScript]</dd>
+          <dt>Links</dt><dd><a href="#">GitHub</a> &middot; <a href="#">Live demo</a></dd>
+        </dl>
+        <div class="shot" role="img" aria-label="Screenshot placeholder for project 1">Screenshot of project 1</div>
+      </article>
+      <article class="proj">
+        <h3>[Project 2 name]</h3>
+        <p>[One line on what it is.]</p>
+        <dl>
+          <dt>Problem</dt><dd>[What problem did it solve?]</dd>
+          <dt>My contribution</dt><dd>[What exactly did you do?]</dd>
+          <dt>Tools</dt><dd>[Tools used]</dd>
+          <dt>Links</dt><dd><a href="#">GitHub</a></dd>
+        </dl>
+        <div class="shot" role="img" aria-label="Screenshot placeholder for project 2">Screenshot of project 2</div>
+      </article>
+      <article class="proj">
+        <h3>[Project 3 name]</h3>
+        <p>[One line on what it is.]</p>
+        <dl>
+          <dt>Problem</dt><dd>[What problem did it solve?]</dd>
+          <dt>My contribution</dt><dd>[What exactly did you do?]</dd>
+          <dt>Tools</dt><dd>[Tools used]</dd>
+          <dt>Links</dt><dd><a href="#">GitHub</a></dd>
+        </dl>
+        <div class="shot" role="img" aria-label="Screenshot placeholder for project 3">Screenshot of project 3</div>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Project experience</h2>
+    <div>
+      <div class="tl">
+        <h3>Personal portfolio website</h3>
+        <p class="meta">TICT2252 System Analysis and Design &middot; Individual project &middot; 2026</p>
+        <p>Planned, designed and built this website as a full small system: requirements, use-case and activity diagrams, site map, wireframes, development, testing and deployment.</p>
+      </div>
+      <div class="tl">
+        <h3>[University or personal project]</h3>
+        <p class="meta">[Module or context] &middot; [Dates]</p>
+        <p>[Your role, what you built and what you learned. More project experience will be added here.]</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv">
+    <h2>CV</h2>
+    <div>
+      <p>My latest CV as a PDF.</p>
+      <div class="btns">
+        <a class="btn p" href="Menura_Deshan_CV.pdf" target="_blank" rel="noopener">View CV</a>
+        <a class="btn s" href="Menura_Deshan_CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact and links</h2>
+    <div>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:deshanmenura10@gmail.com">deshanmenura10@gmail.com</a></dd>
+        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/menura-deshan-14103137a" target="_blank" rel="noopener">linkedin.com/in/menura-deshan-14103137a</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/Menuradeshan1" target="_blank" rel="noopener">github.com/Menuradeshan1</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="in">&copy; 2026 Menura Deshan. Built for TICT2252 System Analysis and Design.</div>
+</footer>
+</body>
+</html>
